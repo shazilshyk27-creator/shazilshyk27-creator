@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="Two reaching hands, one painted with Van Gogh's The Starry Night, with a small window between them" width="100%">
 
-<h1>Hi 👋, I'm Shazil</h1>
+<h1>Hi, I'm Shazil</h1>
 
 <h3>Software Engineer</h3>
 
@@ -14,7 +14,7 @@
 
 ---
 
-<h2 align="center">🚀 About Me</h2>
+<h2 align="center">About Me</h2>
 
 <img align="right" src="assets/portrait.png" alt="Stippled portrait of Shazil" width="220">
 
@@ -28,7 +28,7 @@ Art and sketching have been part of my life for years. They shape how I think ab
 
 <br clear="right">
 
-<h2 align="center">🤝 Connect</h2>
+<h2 align="center">Connect</h2>
 
 <p align="center">
   <a href="https://github.com/shazilshyk27-creator"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="40"></a>
@@ -37,7 +37,7 @@ Art and sketching have been part of my life for years. They shape how I think ab
   <a href="https://instagram.com/shazil__27"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" height="40"></a>
 </p>
 
-<h2 align="center">💻 Tech Stack</h2>
+<h2 align="center">Tech Stack</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,c,cpp,html,css,js,ts,react,opencv,mysql&perline=10" alt="Python, C, C++, HTML, CSS, JavaScript, TypeScript, React, OpenCV, MySQL">
@@ -45,13 +45,13 @@ Art and sketching have been part of my life for years. They shape how I think ab
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,ps&perline=10" alt="Git, GitHub, VS Code, Figma, Photoshop">
 </p>
 
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center">GitHub Stats</h2>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=shazilshyk27-creator&theme=dark&hide_border=true&background=0D1117" alt="GitHub streak stats">
 </p>
 
-<h2 align="center">📈 Activity Graph</h2>
+<h2 align="center">Activity Graph</h2>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=shazilshyk27-creator&bg_color=0d1117&color=c9d1d9&line=7fb6e8&point=f7d44c&area=true&area_color=1f3f93&hide_border=true" alt="Contribution activity graph" width="100%">
