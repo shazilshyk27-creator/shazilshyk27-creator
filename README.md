@@ -1,24 +1,66 @@
-# 💫 About Me:
-Software Engineer | Python developer | learner
+<div align="center">
 
+<img src="assets/banner.svg" alt="Shazil Shahzad, software engineer. Python, AI and art, under a starry night sky." width="100%">
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Shazil Shahzad) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shazil__27) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Shazil Shahzad) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/Shazil) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shazilshyk27@gmail.com) 
+</div>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Shazil Shahad&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Shazil Shahad&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Shazil Shahad&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<br>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Shazil Shahad&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<img src="assets/h-studio.svg" alt="The Studio: about me" width="100%">
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Shazil Shahad&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<br>
 
----
-[![](https://komarev.com/ghpvc/?username=Shazil Shahad&icon=0&color=0)](https://visitcount.itsvg.in)
+Computer science student and Python developer, happiest where code and art meet. I build AI tools, voice assistants and websites, I test software to make it better, and when I am away from the keyboard I draw.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+*Software Engineer · Python developer · learner*
+
+<br>
+
+<img src="assets/h-gallery.svg" alt="The Gallery: selected projects" width="100%">
+
+<br>
+
+<a href="https://github.com/shazilshyk27-creator/Artsense-ai"><img src="assets/card-artsense.svg" alt="ArtSense AI: upload an artwork and get an analysis of its style, medium, colour palette, texture and composition, with confidence scores for each. TypeScript, React, Computer Vision, AI." width="100%"></a>
+
+<a href="https://github.com/shazilshyk27-creator/voice-controlled-assistant"><img src="assets/card-nova.svg" alt="Nova, a voice assistant: speak a command and Nova answers out loud, opening apps, searching the web and telling the time. Python, SpeechRecognition, pyttsx3, PyAudio." width="100%"></a>
+
+<a href="https://github.com/shazilshyk27-creator/shazil-shahzad-portfolio"><img src="assets/card-portfolio.svg" alt="Personal Portfolio: a responsive single-page site with projects, skills, a downloadable CV and a section for his drawings. HTML, CSS, JavaScript." width="100%"></a>
+
+<br>
+
+<img src="assets/h-constellation.svg" alt="The Constellation: tools and technologies" width="100%">
+
+<br>
+
+<img src="assets/constellation.svg" alt="Skills drawn as constellations. Code: Python, C, C++, SQL, HTML5. Data and AI: NumPy, Pandas, OpenCV, OpenAI API. Craft: Figma, Photoshop, Lightroom. Practice: Git, GitHub, software testing." width="100%">
+
+<br>
+
+<img src="assets/h-observatory.svg" alt="The Observatory: GitHub activity" width="100%">
+
+<br>
+
+<p align="center">
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats.shion.dev/api?username=shazilshyk27-creator&show_icons=true&hide_border=true&bg_color=0b1a4a&title_color=f7d44c&text_color=cfe6f7&icon_color=7fb6e8&ring_color=f7d44c&include_all_commits=true&border_radius=14">
+  <img height="170" alt="Most used languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=shazilshyk27-creator&layout=compact&hide_border=true&bg_color=0b1a4a&title_color=f7d44c&text_color=cfe6f7&border_radius=14&langs_count=6">
+</p>
+
+<p align="center">
+  <img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=shazilshyk27-creator&background=0b1a4a&ring=f7d44c&fire=f2a73b&currStreakNum=f7d44c&sideNums=f7d44c&currStreakLabel=cfe6f7&sideLabels=cfe6f7&dates=7fb6e8&stroke=1f3f93&border=1f3f93&hide_border=true&border_radius=14">
+</p>
+
+<br>
+
+<img src="assets/h-letters.svg" alt="Letters: get in touch" width="100%">
+
+<br>
+
+<p align="center">
+  <a href="mailto:shazilshyk27@gmail.com">Email</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://instagram.com/shazil__27">Instagram</a>
+</p>
+
+<br>
+
+<img src="assets/footer.svg" alt="Thanks for stopping by. Built under a starry sky." width="100%">
