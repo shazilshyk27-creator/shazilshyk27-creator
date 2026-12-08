@@ -22,7 +22,7 @@
 
 I work on Python development, AI/ML, web applications and practical automation, and I've tested websites as an **SQA intern at Big Brains**.
 
-Right now I'm building my foundation in **machine learning** with **NumPy, Pandas, OpenCV and the OpenAI API**, and putting it to work in projects like [ArtSense AI](https://github.com/shazilshyk27-creator/Artsense-ai) and [Nova](https://github.com/shazilshyk27-creator/voice-controlled-assistant), my voice assistant.
+I build with **PHP and Python**, keep my work on **GitHub**, and use **Photoshop** for the visual side. You can see it in projects like [ArtSense AI](https://github.com/shazilshyk27-creator/Artsense-ai) and [Nova](https://github.com/shazilshyk27-creator/voice-controlled-assistant), my voice assistant.
 
 Art and sketching have been part of my life for years. They shape how I think about interfaces: composition, detail, contrast and balance.
 
@@ -47,10 +47,4 @@ Art and sketching have been part of my life for years. They shape how I think ab
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=shazilshyk27-creator&theme=dark&hide_border=true&background=0D1117" alt="GitHub streak stats">
-</p>
-
-<h2 align="center">Activity Graph</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shazilshyk27-creator&bg_color=0d1117&color=c9d1d9&line=7fb6e8&point=f7d44c&area=true&area_color=1f3f93&hide_border=true" alt="Contribution activity graph" width="100%">
 </p>
