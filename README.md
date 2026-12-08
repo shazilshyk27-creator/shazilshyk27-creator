@@ -1,66 +1,58 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Shazil Shahzad, software engineer. Python, AI and art, under a starry night sky." width="100%">
+<img src="assets/banner.svg" alt="Two reaching hands, one painted with Van Gogh's The Starry Night, with a small window between them" width="100%">
+
+<h1>Hi 👋, I'm Shazil</h1>
+
+<h3>Software Engineer</h3>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=C9D1D9&center=true&vCenter=true&width=460&lines=Python+%C2%B7+AI%2FML+%C2%B7+Creative+Tech;I+code%2C+but+I+also+draw." alt="Python, AI/ML, Creative Tech. I code, but I also draw.">
+
+<p>Building software with logic, creativity and purpose.</p>
 
 </div>
 
-<br>
+---
 
-<img src="assets/h-studio.svg" alt="The Studio: about me" width="100%">
+<h2 align="center">🚀 About Me</h2>
 
-<br>
+<img align="right" src="assets/portrait.png" alt="Stippled portrait of Shazil" width="220">
 
-Computer science student and Python developer, happiest where code and art meet. I build AI tools, voice assistants and websites, I test software to make it better, and when I am away from the keyboard I draw.
+**Shazil** here, a Computer Science student at the University of Agriculture Faisalabad (graduating 2027) and an aspiring software engineer.
 
-*Software Engineer · Python developer · learner*
+I work on Python development, AI/ML, web applications and practical automation, and I've tested websites as an **SQA intern at Big Brains**.
 
-<br>
+Right now I'm building my foundation in **machine learning** with **NumPy, Pandas, OpenCV and the OpenAI API**, and putting it to work in projects like [ArtSense AI](https://github.com/shazilshyk27-creator/Artsense-ai) and [Nova](https://github.com/shazilshyk27-creator/voice-controlled-assistant), my voice assistant.
 
-<img src="assets/h-gallery.svg" alt="The Gallery: selected projects" width="100%">
+Art and sketching have been part of my life for years. They shape how I think about interfaces: composition, detail, contrast and balance.
 
-<br>
+<br clear="right">
 
-<a href="https://github.com/shazilshyk27-creator/Artsense-ai"><img src="assets/card-artsense.svg" alt="ArtSense AI: upload an artwork and get an analysis of its style, medium, colour palette, texture and composition, with confidence scores for each. TypeScript, React, Computer Vision, AI." width="100%"></a>
-
-<a href="https://github.com/shazilshyk27-creator/voice-controlled-assistant"><img src="assets/card-nova.svg" alt="Nova, a voice assistant: speak a command and Nova answers out loud, opening apps, searching the web and telling the time. Python, SpeechRecognition, pyttsx3, PyAudio." width="100%"></a>
-
-<a href="https://github.com/shazilshyk27-creator/shazil-shahzad-portfolio"><img src="assets/card-portfolio.svg" alt="Personal Portfolio: a responsive single-page site with projects, skills, a downloadable CV and a section for his drawings. HTML, CSS, JavaScript." width="100%"></a>
-
-<br>
-
-<img src="assets/h-constellation.svg" alt="The Constellation: tools and technologies" width="100%">
-
-<br>
-
-<img src="assets/constellation.svg" alt="Skills drawn as constellations. Code: Python, C, C++, SQL, HTML5. Data and AI: NumPy, Pandas, OpenCV, OpenAI API. Craft: Figma, Photoshop, Lightroom. Practice: Git, GitHub, software testing." width="100%">
-
-<br>
-
-<img src="assets/h-observatory.svg" alt="The Observatory: GitHub activity" width="100%">
-
-<br>
+<h2 align="center">🤝 Connect</h2>
 
 <p align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.shion.dev/api?username=shazilshyk27-creator&show_icons=true&hide_border=true&bg_color=0b1a4a&title_color=f7d44c&text_color=cfe6f7&icon_color=7fb6e8&ring_color=f7d44c&include_all_commits=true&border_radius=14">
-  <img height="170" alt="Most used languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=shazilshyk27-creator&layout=compact&hide_border=true&bg_color=0b1a4a&title_color=f7d44c&text_color=cfe6f7&border_radius=14&langs_count=6">
+  <a href="https://github.com/shazilshyk27-creator"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="40"></a>
+  <a href="https://www.linkedin.com/in/shazil-shahzad-281b0131a/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="40"></a>
+  <a href="mailto:shazilshahzad122@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="40"></a>
+  <a href="https://instagram.com/shazil__27"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" height="40"></a>
 </p>
+
+<h2 align="center">💻 Tech Stack</h2>
 
 <p align="center">
-  <img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=shazilshyk27-creator&background=0b1a4a&ring=f7d44c&fire=f2a73b&currStreakNum=f7d44c&sideNums=f7d44c&currStreakLabel=cfe6f7&sideLabels=cfe6f7&dates=7fb6e8&stroke=1f3f93&border=1f3f93&hide_border=true&border_radius=14">
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,html,css,js,ts,react,opencv,mysql&perline=10" alt="Python, C, C++, HTML, CSS, JavaScript, TypeScript, React, OpenCV, MySQL">
+  <br>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,ps&perline=10" alt="Git, GitHub, VS Code, Figma, Photoshop">
 </p>
 
-<br>
-
-<img src="assets/h-letters.svg" alt="Letters: get in touch" width="100%">
-
-<br>
+<h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
-  <a href="mailto:shazilshyk27@gmail.com">Email</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://instagram.com/shazil__27">Instagram</a>
+  <img src="https://streak-stats.demolab.com/?user=shazilshyk27-creator&theme=dark&hide_border=true&background=0D1117" alt="GitHub streak stats">
 </p>
 
-<br>
+<h2 align="center">📈 Activity Graph</h2>
 
-<img src="assets/footer.svg" alt="Thanks for stopping by. Built under a starry sky." width="100%">
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shazilshyk27-creator&bg_color=0d1117&color=c9d1d9&line=7fb6e8&point=f7d44c&area=true&area_color=1f3f93&hide_border=true" alt="Contribution activity graph" width="100%">
+</p>
