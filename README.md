@@ -43,8 +43,6 @@ Art and sketching have been part of my life for years. They shape how I think ab
   <img src="https://skillicons.dev/icons?i=php,py,github,ps" alt="PHP, Python, GitHub, Photoshop">
 </p>
 
-<h2 align="center">GitHub Stats</h2>
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=shazilshyk27-creator&theme=dark&hide_border=true&background=0D1117" alt="GitHub streak stats">
+  <img src="assets/eyes.png" alt="Pink pixel-art close-up of a pair of eyes in a frame" width="440">
 </p>
