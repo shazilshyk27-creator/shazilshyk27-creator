@@ -44,5 +44,5 @@ Art and sketching have been part of my life for years. They shape how I think ab
 </p>
 
 <p align="center">
-  <img src="assets/eyes.png" alt="Pink pixel-art close-up of a pair of eyes in a frame" width="440">
+  <img src="assets/retro-desk.png" alt="Pixel-art retro computer printing hello world, next to a cup of coffee and a notebook" width="440">
 </p>
