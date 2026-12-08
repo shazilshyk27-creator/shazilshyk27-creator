@@ -40,9 +40,7 @@ Art and sketching have been part of my life for years. They shape how I think ab
 <h2 align="center">Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,c,cpp,html,css,js,ts,react,opencv,mysql&perline=10" alt="Python, C, C++, HTML, CSS, JavaScript, TypeScript, React, OpenCV, MySQL">
-  <br>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,ps&perline=10" alt="Git, GitHub, VS Code, Figma, Photoshop">
+  <img src="https://skillicons.dev/icons?i=php,py,github,ps" alt="PHP, Python, GitHub, Photoshop">
 </p>
 
 <h2 align="center">GitHub Stats</h2>
